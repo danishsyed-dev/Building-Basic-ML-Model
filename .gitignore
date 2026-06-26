@@ -1,0 +1,16 @@
+# Project Specific Documentation
+PROJECT_KNOWLEDGE_BASE.md
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Python Cache and Compiled bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating System Files
+Thumbs.db
+desktop.ini
+.DS_Store
